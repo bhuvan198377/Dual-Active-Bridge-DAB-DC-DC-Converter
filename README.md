@@ -27,3 +27,13 @@ Both bridges switch at 1 kHz with 50% duty. The secondary bridge is delayed by a
 ## Author
 
 **Bolleboina Karthikeya**
+
+    
+## Contributors
+
+This was a joint project by:
+
+- [Alavala Bhuvan](https://github.com/bhuvan198377)
+- [Bolleboina Karthikeya](https://github.com/Karthikeya12724)
+
+[Original Repository](https://github.com/Karthikeya12724/Dual-Active-Bridge-DAB-DC-DC-Converter)
